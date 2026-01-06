@@ -1,4 +1,4 @@
-module nillchan_sql
+module base_database
 
 go 1.24.6
 

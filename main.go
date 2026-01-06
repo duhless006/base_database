@@ -1,10 +1,10 @@
 package main
 
 import (
+	"base_database/postgres"
+	"base_database/simple_sql"
 	"context"
 	"fmt"
-	"nillchan_sql/postgres"
-	"nillchan_sql/simple_sql"
 )
 
 func main() {
