@@ -11,6 +11,7 @@ import (
 // 	"nillchan_sql/simple_sql"
 
 func main() {
+
 	fmt.Println("start http server...")
 
 	err := http_server.StartServer()

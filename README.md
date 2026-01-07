@@ -14,3 +14,7 @@ migrate -path migrations -database "postgres://postgres:111@localhost:5432/postg
 connString := os.Getenv("conn_string")
 pgx.Connect(ctx, connString)
 **export conn_string=postgres://postgres:111@localhost:5432/postgres?sslmode=disable**
+
+## docker volume
+**мапим 2 директории** 
+docker run --volume ./out:/app/out volumetest
